@@ -1,1 +1,7 @@
-Welcome to the Kirby_Air_Ride_UHD_Texture_Pack wiki!
+![img](https://github.com/quinton-ashley/Air_Ride_Comparisons/blob/master/GKYE01-2.png?raw=true)
+![img](https://github.com/quinton-ashley/Air_Ride_Comparisons/blob/master/GKYE01-5.png?raw=true)
+![img](https://github.com/quinton-ashley/Air_Ride_Comparisons/blob/master/GKYE01-6.png?raw=true)
+![img](https://github.com/quinton-ashley/Air_Ride_Comparisons/blob/master/GKYE01-7.png?raw=true)
+![img](https://github.com/quinton-ashley/Air_Ride_Comparisons/blob/master/GKYE01-8.png?raw=true)
+![img](https://github.com/quinton-ashley/Air_Ride_Comparisons/blob/master/GKYE01-10.png?raw=true)
+![img](https://github.com/quinton-ashley/Air_Ride_Comparisons/blob/master/GKYE01-11.png?raw=true)
